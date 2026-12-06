@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="2210" viewBox="0 0 420 2210" role="img" aria-labelledby="title desc">
+<title id="title">Mobile wireframe - trilingual personal portfolio</title><desc id="desc">Original low-fidelity single-column mobile layout. Language controls remain visible. The mobile menu leads to the same stable anchors as desktop.</desc>
+<defs><style>text{font-family:Arial,sans-serif;fill:#222}.small{font-size:14px}.label{font-size:16px;font-weight:700;letter-spacing:1px}.body{font-size:18px}.heading{font-size:30px;font-weight:700}.muted{fill:#666}.mono{font-family:monospace}.box{fill:#f7f7f7;stroke:#999;stroke-width:1.5}.line{stroke:#bbb;stroke-width:1}.dashed{stroke-dasharray:6 5}</style></defs>
+<rect width="420" height="2210" fill="#fff"/>
+<text x="24" y="28" class="small mono muted">DESIGN WIREFRAME / MOBILE / 420 CSS PX</text>
+<rect x="20" y="48" width="380" height="58" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="34" y="85" class="label">NAME / NOTES</text>
+<rect x="308" y="60" width="78" height="34" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="320" y="83" class="small">Menu</text>
+<rect x="20" y="116" width="380" height="42" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="47" y="144" class="label">KZ          RU          EN</text>
+<text x="24" y="195" class="label muted">01 / INTRODUCTION</text>
+<rect x="20" y="213" width="380" height="282" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="258" class="heading">PUBLIC NAME</text>
+<text x="40" y="300" class="heading">Personal portfolio</text>
+<text x="40" y="339" class="body">Approved introduction.</text>
+<line x1="40" y1="364" x2="372" y2="364" class="line"/>
+<line x1="40" y1="379" x2="372" y2="379" class="line"/>
+<line x1="40" y1="394" x2="305.6" y2="394" class="line"/>
+<rect x="40" y="435" width="176" height="38" fill="#eee" stroke="#999" stroke-width="1.5"/>
+<text x="61" y="461" class="body">View projects</text>
+<rect x="232" y="435" width="146" height="38" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="256" y="461" class="body">Contact</text>
+<rect x="20" y="511" width="380" height="95" fill="#f3f3f3" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="547" class="label">CONFIRMED CONTEXT</text>
+<text x="40" y="583" class="body">Education / project status</text>
+<text x="24" y="651" class="label muted">02 / EDUCATION</text>
+<rect x="20" y="669" width="380" height="160" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="707" class="body">University and major</text>
+<line x1="40" y1="735" x2="372" y2="735" class="line"/>
+<line x1="40" y1="750" x2="305.6" y2="750" class="line"/>
+<text x="40" y="791" class="body">Previous school, if approved</text>
+<text x="24" y="871" class="label muted">03 / LEARNING</text>
+<rect x="20" y="890" width="380" height="118" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="929" class="body">Evidence of learning</text>
+<line x1="40" y1="958" x2="372" y2="958" class="line"/>
+<line x1="40" y1="973" x2="305.6" y2="973" class="line"/>
+<text x="24" y="1050" class="label muted">04 / PROJECTS</text>
+<rect x="20" y="1067" width="380" height="40" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1095" class="small">All / Websites / Design / Testing</text>
+<rect x="20" y="1123" width="380" height="126" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1159" class="body">Current website project</text>
+<line x1="40" y1="1185" x2="372" y2="1185" class="line"/>
+<line x1="40" y1="1200" x2="305.6" y2="1200" class="line"/>
+<text x="40" y="1229" class="small muted">Verified status / safe link</text>
+<rect x="20" y="1265" width="380" height="126" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1301" class="body">Design and quality evidence</text>
+<line x1="40" y1="1327" x2="372" y2="1327" class="line"/>
+<line x1="40" y1="1342" x2="305.6" y2="1342" class="line"/>
+<text x="40" y="1371" class="small muted">Verified status / safe link</text>
+<text x="24" y="1433" class="label muted">05 / INTERESTS AND ACTIVITIES</text>
+<rect x="20" y="1450" width="380" height="99" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1486" class="body">Owner-approved public details</text>
+<line x1="40" y1="1514" x2="305.6" y2="1514" class="line"/>
+<text x="24" y="1592" class="label muted">06 / FUTURE PLANS</text>
+<rect x="20" y="1609" width="380" height="99" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1646" class="body">Confirmed intentions</text>
+<line x1="40" y1="1674" x2="305.6" y2="1674" class="line"/>
+<text x="24" y="1750" class="label muted">07 / CONTACT</text>
+<rect x="20" y="1767" width="380" height="293" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="40" y="1807" class="body">Approved public contact</text>
+<text x="40" y="1840" class="label">Local email draft</text>
+<rect x="40" y="1856" width="340" height="34" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="52" y="1879" class="small muted">Name / subject</text>
+<rect x="40" y="1900" width="340" height="62" fill="#fff" stroke="#999" stroke-width="1.5"/>
+<text x="52" y="1925" class="small muted">Message</text>
+<rect x="40" y="1973" width="340" height="38" fill="#eee" stroke="#999" stroke-width="1.5"/>
+<text x="70" y="1999" class="body">Open email application</text>
+<text x="40" y="2038" class="small muted">The site does not send or save messages.</text>
+<line x1="20" y1="2092" x2="400" y2="2092" class="line"/>
+<text x="24" y="2125" class="small">Privacy / Local preferences only</text>
+<text x="24" y="2155" class="small">Back to top</text>
+<text x="24" y="2190" class="small muted">Wireframe, not a deployed-site screenshot.</text>
+</svg>

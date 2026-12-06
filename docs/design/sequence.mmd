@@ -1,0 +1,18 @@
+sequenceDiagram
+    actor Visitor
+    participant Page as Portfolio page
+    participant Locale as Localization module
+    participant Storage as Browser localStorage
+    Visitor->>Page: Choose RU, KZ or EN
+    Page->>Locale: Request supported language code
+    Locale->>Locale: Validate ru, kk or en
+    Locale->>Page: Update text, metadata and active control
+    Note over Page,Locale: Keep fragment, focus and project filter
+    Locale->>Storage: Save language preference
+    alt Storage available
+        Storage-->>Locale: Preference saved
+    else Storage denied
+        Storage-->>Locale: Storage exception
+        Locale->>Locale: Continue with in-memory language
+    end
+    Page-->>Visitor: Show translated page at the same section

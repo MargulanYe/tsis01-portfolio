@@ -1,0 +1,19 @@
+flowchart TD
+    H["Home / #home"]
+    A["About and education / #about"]
+    L["Learning portfolio / #learning"]
+    P["Projects and filters / #projects"]
+    I["Interests, achievements, activities / #life"]
+    F["Future plans / #future"]
+    C["Contact / #contact"]
+    R["Privacy / #privacy"]
+    H --> A
+    A --> L
+    L --> P
+    P --> I
+    I --> F
+    F --> C
+    C --> R
+    R -. "Return to top" .-> H
+    H -. "View projects" .-> P
+    H -. "Contact" .-> C

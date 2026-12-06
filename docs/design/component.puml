@@ -1,0 +1,33 @@
+@startuml
+title Static portfolio component design
+top to bottom direction
+skinparam componentStyle rectangle
+skinparam shadowing false
+actor "Visitor" as visitor
+node "Browser" {
+  component "Semantic page\nindex.html" as page
+  component "Visual system\nassets/styles.css" as styles
+  component "Public profile and translations\nassets/content.js" as content
+  component "Navigation, localization and interactions\nassets/app.js" as app
+  database "Optional localStorage\nlanguage and theme only" as storage
+}
+node "InfinityFree free hosting" {
+  artifact "Public static release\nHTML, CSS, JavaScript, local assets" as release
+}
+component "Visitor's email application\nseparate from the website" as email
+visitor --> page : view and interact
+release --> page : HTTPS delivery
+page --> styles : presentation
+app --> content : read approved data
+app --> page : safe DOM updates
+app --> storage : guarded preference access
+page ..> email : user opens a validated mailto draft
+note bottom of email
+The website does not send messages.
+A confirmed public destination is required.
+end note
+note bottom of release
+No backend, authentication, analytics
+or private media in the application.
+end note
+@enduml
