@@ -1,0 +1,317 @@
+{
+  "status": "PASS",
+  "public_url": "https://yezhekhan-margulan.infinityfree.me/",
+  "checked_at": "2026-12-06T13:54:26.057Z",
+  "environment": "Cloud Chromium; live InfinityFree origin; desktop viewport 1363×936 and same-origin iframe viewport 360×900 CSS pixels",
+  "checks": [
+    {
+      "id": "H01",
+      "name": "Public HTTPS page and portfolio identity",
+      "status": "PASS",
+      "maps_to": [
+        "T16"
+      ],
+      "observed": "The public portfolio opened over HTTPS without a certificate-warning interstitial. The Russian title and supplied identity were visible; the clean root URL was subsequently opened successfully.",
+      "evidence": [
+        "docs/testing/screenshots/hosted-desktop.jpg"
+      ],
+      "details": {
+        "bodyFont": "Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "heading": "Учёба. Практика.\nРезультат.",
+        "language": "ru",
+        "scripts": [
+          "assets/content.js",
+          "assets/app.js"
+        ],
+        "scrollWidth": 1348,
+        "styles": [
+          "assets/styles.css"
+        ],
+        "title": "Ежехан Маргулан | Информационные системы",
+        "url": "https://yezhekhan-margulan.infinityfree.me/?i=1",
+        "viewport": {
+          "height": 936,
+          "width": 1363
+        }
+      }
+    },
+    {
+      "id": "H02",
+      "name": "Hosted RU/KK/EN UI and document metadata",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "RU, KK and EN controls changed the visible content, document title and document language to ru, kk and en respectively on the published website.",
+      "details": [
+        {
+          "language": "ru",
+          "title": "Ежехан Маргулан | Информационные системы",
+          "heading": "Учёба. Практика.\nРезультат."
+        },
+        {
+          "heading": "Білім. Тәжірибе.\nНәтиже.",
+          "language": "kk",
+          "title": "Ежехан Марғұлан | Ақпараттық жүйелер"
+        },
+        {
+          "heading": "Learning. Practice.\nProgress.",
+          "language": "en",
+          "title": "Yezhekhan Margulan | Information Systems"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "name": "Hosted project filter and details disclosure",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "Engineering filter selected; Projects: 1 shown; View project details expanded and displayed project explanation."
+    },
+    {
+      "id": "H04",
+      "name": "Navigation targets and Contact activation",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "All six navigation anchors resolve to existing sections. Activating Contact updated the URL to #contact and displayed the contact section.",
+      "details": {
+        "navigation": [
+          {
+            "href": "#about",
+            "targetExists": true,
+            "text": "Education"
+          },
+          {
+            "href": "#learning",
+            "targetExists": true,
+            "text": "Learning"
+          },
+          {
+            "href": "#projects",
+            "targetExists": true,
+            "text": "Projects"
+          },
+          {
+            "href": "#life",
+            "targetExists": true,
+            "text": "Beyond study"
+          },
+          {
+            "href": "#future",
+            "targetExists": true,
+            "text": "Plans"
+          },
+          {
+            "href": "#contact",
+            "targetExists": true,
+            "text": "Contact"
+          }
+        ],
+        "contact": {
+          "focusedId": "",
+          "hash": "#contact",
+          "heading": "Get in touch"
+        }
+      }
+    },
+    {
+      "id": "H05",
+      "name": "Hosted validation, local draft, safe text and clipboard",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "Empty submission showed three required-field errors. A valid synthetic draft preserved <b> text literally with no bold elements, kept the approved recipient and copied the expected test text. The form was then cleared; no email was sent.",
+      "details": {
+        "requiredErrors": [
+          "Enter your name.",
+          "Enter a reply email.",
+          "Enter a message."
+        ],
+        "literalMarkup": true,
+        "clipboardMatchesTest": true,
+        "recipient": "mailto:ezhekhanmargulan%40gmail.com",
+        "sent": false
+      }
+    },
+    {
+      "id": "H06",
+      "name": "Theme persists after hosted page reload",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "The dark theme and its rgb(23, 28, 36) body background persisted after a hosted page reload.",
+      "details": {
+        "before": {
+          "background": "rgb(23, 28, 36)",
+          "theme": "dark"
+        },
+        "after": {
+          "background": "rgb(23, 28, 36)",
+          "theme": "dark"
+        }
+      }
+    },
+    {
+      "id": "H07",
+      "name": "Nested missing path shows custom trilingual 404 and returns home",
+      "status": "PASS",
+      "maps_to": [
+        "T16",
+        "R02"
+      ],
+      "observed": "A nested missing path displayed the custom RU/KK/EN error page. Its English home link returned to the actual portfolio with document language en. Numeric HTTP status was not recorded.",
+      "evidence": [
+        "docs/testing/screenshots/hosted-404.jpg"
+      ],
+      "details": {
+        "missingPath": "/qa/missing-page",
+        "errorPageTitle": "404 · Страница не найдена · Бет табылмады · Page not found",
+        "returnHome": {
+          "language": "en",
+          "title": "Yezhekhan Margulan | Information Systems",
+          "url": "https://yezhekhan-margulan.infinityfree.me/index.html?lang=en"
+        }
+      }
+    },
+    {
+      "id": "H08",
+      "name": "Hosted CSS/JavaScript working and origin-filtered error diagnostic",
+      "status": "PASS",
+      "maps_to": [
+        "T16"
+      ],
+      "observed": "Hosted CSS rendered and the language, filter and draft scripts worked. The origin-filtered error diagnostic was empty; unrelated browser-extension metadata errors appeared in the unfiltered sample.",
+      "details": {
+        "scripts": [
+          "assets/content.js",
+          "assets/app.js"
+        ],
+        "styles": [
+          "assets/styles.css"
+        ],
+        "renderedCss": true,
+        "functionalEvidence": [
+          "H02 language switching",
+          "H03 filtering and disclosure",
+          "H05 local draft and clipboard"
+        ],
+        "originFilteredErrors": [],
+        "diagnosticNote": "The unfiltered 20-entry sample contains browser extension metadata errors, not errors from the portfolio origin."
+      }
+    },
+    {
+      "id": "H09",
+      "name": "Published RU/KK/EN at a 360px CSS viewport",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "At a same-origin 360px CSS viewport, RU/KK/EN each had scrollWidth equal to clientWidth (345px), with no horizontal overflow. Five measured header controls were 44×44px. This is an iframe layout check, not a physical-phone test.",
+      "evidence": [
+        "docs/testing/screenshots/hosted-mobile.jpg"
+      ],
+      "details": {
+        "method": "Same-origin iframe on the published responsive-preview.html; no phone or engine emulation",
+        "views": [
+          {
+            "clientWidth": 345,
+            "controls": [
+              {
+                "height": 44,
+                "label": "Қазақша",
+                "width": 44
+              },
+              {
+                "height": 44,
+                "label": "Русский",
+                "width": 44
+              },
+              {
+                "height": 44,
+                "label": "English",
+                "width": 44
+              },
+              {
+                "height": 44,
+                "label": "Включить тёмную тему",
+                "width": 44
+              },
+              {
+                "height": 44,
+                "label": "Открыть меню",
+                "width": 44
+              }
+            ],
+            "heading": "Учёба. Практика.\nРезультат.",
+            "language": "ru",
+            "scrollWidth": 345,
+            "width": 360
+          },
+          {
+            "clientWidth": 345,
+            "heading": "Білім. Тәжірибе.\nНәтиже.",
+            "language": "kk",
+            "scrollWidth": 345,
+            "width": 360
+          },
+          {
+            "clientWidth": 345,
+            "heading": "Learning. Practice.\nProgress.",
+            "language": "en",
+            "scrollWidth": 345,
+            "width": 360
+          }
+        ]
+      }
+    },
+    {
+      "id": "H10",
+      "name": "Hosted mobile menu opens and closes after Contact navigation",
+      "status": "PASS",
+      "maps_to": [
+        "T17"
+      ],
+      "observed": "The mobile menu opened, then closed after Contact selection. The frame URL gained #contact, focus moved to contact-title and the form remained within the 345px content width.",
+      "details": {
+        "clientWidth": 345,
+        "focusedId": "contact-title",
+        "formWidth": 263,
+        "hash": "#contact",
+        "language": "en",
+        "menuExpanded": "false",
+        "scrollWidth": 345
+      }
+    }
+  ],
+  "screenshots": [
+    "docs/testing/screenshots/hosting-files.jpg",
+    "docs/testing/screenshots/hosted-desktop.jpg",
+    "docs/testing/screenshots/hosted-mobile.jpg",
+    "docs/testing/screenshots/hosted-404.jpg"
+  ],
+  "diagnostics": [
+    {
+      "experiment": "Cross-origin iframe through local QA fixture",
+      "result": "Cookies are not enabled.",
+      "resolution": "Tested the published site through a same-origin 360px iframe; browser cookie/security settings were not changed."
+    },
+    {
+      "experiment": "Native clipped screenshot API",
+      "result": "The clipped capture call reported a timeout; the subsequent supported getScreenshot call returned the requested region.",
+      "resolution": "Saved the returned JPEG unchanged. The requested region is the same-origin iframe at document coordinates x=22, y=148, width=362, height=800."
+    }
+  ],
+  "limitations": [
+    "Only Chromium was tested; a second engine remains pending.",
+    "The 360px iframe checks responsive CSS layout, not a physical phone or mobile OS.",
+    "Independent human usability test, owner translation/reflection review and teacher checkpoints remain pending.",
+    "No email was sent; contact form prepares a local draft.",
+    "HTTP-to-HTTPS redirect and exact network status code of the custom missing-page response were not recorded."
+  ]
+}

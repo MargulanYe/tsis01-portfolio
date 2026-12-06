@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "observed_at": "2026-12-06T13:58:40.083416+00:00",
+  "source_commit": "54b494927a3105a33bf32143d8efb2ed92876935",
+  "checks": [
+    "Source ZIP paths safe and extracted successfully",
+    "Extracted public files equal working files by SHA-256",
+    "Both extracted JavaScript files pass node --check",
+    "Git bundle verified and cloned successfully",
+    "Restored Git HEAD equals final source commit",
+    "Every restored committed public file equals the packaged public file"
+  ],
+  "public_file_sha256": {
+    "robots.txt": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+    "index.html": "8a3f6c9ed408625d6cf75bf88591b825d3b35e3c9c59beff53995e3c10509f14",
+    "404.html": "9006fdd37dd9cb578561987ea1d95837021ac6b587014a5e3941d4108563b502",
+    ".htaccess": "3b0b592637111ca500473ea520fea5a0f7ee0efb74c62c26632b98a0289feae8",
+    "responsive-preview.html": "7ca96e0dd9e645f7d537eef666d18f1546f950dfdbabb781a05d1fecf5ef0b5b",
+    "assets/styles.css": "0f6ab3c3ac7058b8cc4d386dad853da8cee8f7126013d33424802a839e8ec62b",
+    "assets/app.js": "73f0d84b23cc1e6b6d987274adfaeefcdcfc076757f4398ca5705b3c128b5c52",
+    "assets/favicon.svg": "da500ef9b86b2c8b26e8672a4eda78cee41b426a7873d7ae894165b9de52431e",
+    "assets/content.js": "7066f4169ef6f6bc7d41d5ec794e489a0ff3ee31aeaca4b80204a88121482061"
+  },
+  "bundle_note": "The bundle contains these 6 refs:\n54b494927a3105a33bf32143d8efb2ed92876935 refs/heads/main\n044e32824d5f6e8fa23be473a5dba9885efa0f5b refs/tags/hosted-release-v1.0\n3f849ff6f3464d74a2f74f0093c728e91486a34b refs/tags/local-release-v1\n334fc3ff220f13e361de2fe71045da47079ddf9d refs/tags/local-release-v1.1\n0a94832b5cd1de6dc466f24b5375a3392d9e7242 refs/tags/prototype-v0.1\n54b494927a3105a33bf32143d8efb2ed92876935 HEAD\nThe bundle records a complete history.\nThe bundle uses this hash algorithm: sha1 /workspace/scratch/23bc8523a015/tsis-project/release/history.bundle is okay",
+  "scope": "Archive/code reproducibility check, not a hosted deployment or a fresh browser run from the extracted directory."
+}

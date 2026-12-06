@@ -1,0 +1,208 @@
+{
+  "phase": "Initial browser QA and diagnostic fixtures",
+  "observedAt": "2026-12-06T03:45:56.195Z",
+  "tests": [
+    {
+      "id": "B01",
+      "name": "Kazakh content and navigation",
+      "status": "PASS",
+      "observed": {
+        "hash": "#projects",
+        "identity": "Ежехан Марғұлан",
+        "lang": "kk",
+        "title": "Ежехан Марғұлан | Білім және тәжірибе"
+      }
+    },
+    {
+      "id": "B02",
+      "name": "English switch preserves section and updates metadata",
+      "status": "PASS",
+      "observed": {
+        "description": "Yezhekhan Margulan's portfolio: a third-year Information Systems student at KBTU, with learning projects and plans for master's study.",
+        "hash": "#projects",
+        "identity": "Yezhekhan Margulan",
+        "lang": "en",
+        "title": "Yezhekhan Margulan | Learning and practice"
+      }
+    },
+    {
+      "id": "B03",
+      "name": "Project filter reflects declared categories",
+      "status": "FAIL",
+      "observed": {
+        "count": 0,
+        "emptyVisible": true,
+        "filterPressed": "true"
+      },
+      "reason": "The current project declares categories web/design/engineering but renderer tests only its primary web category."
+    },
+    {
+      "id": "B04",
+      "name": "Theme toggle and persisted reload",
+      "status": "PASS",
+      "observed": {
+        "before": {
+          "label": "Switch to light theme",
+          "pressed": "true",
+          "theme": "dark"
+        },
+        "after": {
+          "lang": "en",
+          "theme": "dark"
+        }
+      }
+    },
+    {
+      "id": "B05",
+      "name": "Empty draft validation and focus",
+      "status": "PASS",
+      "observed": {
+        "draftHidden": true,
+        "errors": [
+          "Enter your name.",
+          "Enter a reply email.",
+          "Enter a message."
+        ],
+        "focus": "name",
+        "status": "Check the highlighted fields."
+      }
+    },
+    {
+      "id": "B06",
+      "name": "Invalid email and short message rejected",
+      "status": "PASS",
+      "observed": {
+        "draftHidden": true,
+        "emailError": "Check the email address, for example name@example.com.",
+        "focus": "email",
+        "messageError": "Your message must contain at least 10 characters."
+      }
+    },
+    {
+      "id": "B07",
+      "name": "Valid draft is safe literal text and encodes approved recipient",
+      "status": "PASS",
+      "observed": {
+        "hidden": false,
+        "htmlChildren": 0,
+        "mailto": "mailto:ezhekhanmargulan%40gmail.com?subject=Message%20from%20the%20portfolio%20website&body=Name%3A%20Test%20Visitor%0AReply%20email%3A%20test.visitor%40example.org%0A%0AMessage%3A%0APlease%20review%20%3Cstrong%3Eliteral%20text%3C%2Fstrong%3E%20%26%20symbols%20in%20this%20local%20draft.",
+        "preview": "Message from the portfolio website\n\nName: Test Visitor\nReply email: test.visitor@example.org\n\nMessage:\nPlease review <strong>literal text</strong> & symbols in this local draft.",
+        "status": "Your draft is ready. Review the text before sending."
+      }
+    },
+    {
+      "id": "B08",
+      "name": "Copy draft reports actual clipboard success",
+      "status": "PASS",
+      "observed": {
+        "status": "Text copied.",
+        "clipboardMatches": true
+      }
+    },
+    {
+      "id": "B09",
+      "name": "Editing input invalidates stale draft and mail link",
+      "status": "PASS",
+      "observed": {
+        "hidden": true,
+        "href": null
+      }
+    },
+    {
+      "id": "B10",
+      "name": "Form reset removes all entered draft data",
+      "status": "PASS",
+      "observed": {
+        "status": "Form cleared.",
+        "values": [
+          "",
+          "",
+          ""
+        ]
+      }
+    },
+    {
+      "id": "B11",
+      "name": "Preference reset restores Russian and light theme",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "status": "Настройки сайта сброшены.",
+        "theme": "light",
+        "url": "http://127.0.0.1:4173/#contact"
+      }
+    },
+    {
+      "id": "B12",
+      "name": "Unsupported URL language safely falls back",
+      "status": "PASS",
+      "observed": {
+        "lang": "ru",
+        "title": "Ежехан Маргулан | Учёба и практика"
+      }
+    },
+    {
+      "id": "B13",
+      "name": "Keyboard skip link reaches main content",
+      "status": "PASS",
+      "observed": {
+        "before": {
+          "href": "#main",
+          "tag": "A",
+          "text": "Перейти к содержимому"
+        },
+        "after": {
+          "hash": "#main",
+          "id": "main"
+        }
+      }
+    },
+    {
+      "id": "B14",
+      "name": "Rendered desktop styles recorded for contrast/target review",
+      "status": "OBSERVED",
+      "observed": {
+        "body": {
+          "background": "rgb(244, 241, 233)",
+          "color": "rgb(28, 34, 40)",
+          "fontSize": "16px"
+        },
+        "hero": {
+          "color": "rgb(98, 100, 95)",
+          "fontSize": "16.48px"
+        },
+        "language": [
+          {
+            "fontSize": "10.24px",
+            "height": 30,
+            "label": "ҚАЗ",
+            "width": 32.4375
+          },
+          {
+            "fontSize": "10.24px",
+            "height": 30,
+            "label": "РУС",
+            "width": 32.4375
+          },
+          {
+            "fontSize": "10.24px",
+            "height": 30,
+            "label": "ENG",
+            "width": 32.4375
+          }
+        ]
+      }
+    },
+    {
+      "id": "B15",
+      "name": "No-script fallback includes confirmed owner facts",
+      "status": "FAIL",
+      "observed": {
+        "formDisabled": true,
+        "jsClass": false,
+        "publicContact": "Публичный адрес для связи пока не указан.",
+        "text": "Перейти к содержимому\n Личное портфолиоУчёба и практика\nОбразование Практика Проекты Вне учёбы Планы Контакты\nJavaScript отключён · өшірулі · disabled\n\nЭто личное портфолио с материалами учебного проекта: требования, адаптивный интерфейс и проверка качества. Биографические сведения и публичный email пока не указаны. Основные разделы ниже доступны на русском. Переключение языка, фильтры и помощник для письма требуют JavaScript. Сайт не отправляет сообщения и не собирает данные формы.\n\nБұл оқу жобасының материалдары бар жеке портфолио: талаптар, бейімделетін интерфейс және сапаны тексеру. Жеке мәліметтер мен ашық email әзірге көрсетілмеген. Төмендегі негізгі бөлімдер орыс тілінде қолжетімді. Тілді ауыстыру, сүзгілер және хат көмекшісі үшін JavaScript қажет. Сайт хабарлама жібермейді және форма деректерін жинамайды.\n\nThis personal portfolio presents a learning project: requirements, a responsive interface and quality checks. Biography and a public email have not been supplied. The main sections below remain available in Russian. Language switching, filters and the email-draft helper require JavaScript. This site does not send messages or collect form submissions.\n\nЛичное портфолио\n\nУчёба. Практика. Результат.\n\nОбразование, учебные работы и планы — в одном месте. Здесь собраны материалы, которые можно показать и объяснить.\n\nПосмотреть проекты↗ Связаться↗\nТекущая работа↗\nПерсональный сайт\n\nОт требований к интерфейсу, проверкам и публикации.\n\nТри языка. Одна история.↓\n\n01 /Основа\n\nОбразование\n\nУчебный путь и выбранное направление.\n\n↗\nУчебный путь\n\nСведения будут добавлены после подтверждения.\n\nУниверситет\nПока не указано\nСпециальность\nПока не указано\nКурс\nПока не указано\nПредыдущая школа\nПока не указано\n\n02 /Обучение через практику\n\nЧто стоит за результатом\n\nМатериалы текущего проекта. Это учебные артефакты сайта, а не список пройденных университетских дисциплин.\n\n01\nТребования и план\n\nПреобразование задания в требования, истории пользователей, критерии приёмки и приорите"
+      }
+    }
+  ]
+}

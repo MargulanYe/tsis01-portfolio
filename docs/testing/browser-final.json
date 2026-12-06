@@ -1,0 +1,435 @@
+{
+  "phase": "Final local browser regression",
+  "browser": "Cloud Chrome / Chromium",
+  "observedAt": "2026-12-06T03:49:24.087Z",
+  "baseUrl": "http://127.0.0.1:4173/",
+  "method": "Cua browser UI actions and read-only DOM observations; responsive tests use explicitly sized iframes; not a physical phone or second browser engine.",
+  "tests": [
+    {
+      "id": "F01",
+      "name": "360px Russian layout and touch controls",
+      "status": "PASS",
+      "observed": {
+        "buttons": [
+          {
+            "font": "14px",
+            "height": 44,
+            "label": "Қазақша",
+            "width": 44
+          },
+          {
+            "font": "14px",
+            "height": 44,
+            "label": "Русский",
+            "width": 44
+          },
+          {
+            "font": "14px",
+            "height": 44,
+            "label": "English",
+            "width": 44
+          },
+          {
+            "font": "16px",
+            "height": 44,
+            "label": "Включить тёмную тему",
+            "width": 44
+          },
+          {
+            "font": "16px",
+            "height": 44,
+            "label": "Открыть меню",
+            "width": 44
+          }
+        ],
+        "lang": "ru",
+        "scrollWidth": 345,
+        "width": 345
+      }
+    },
+    {
+      "id": "F02",
+      "name": "Mobile menu closes and moves focus to selected section",
+      "status": "PASS",
+      "observed": {
+        "active": "about-title",
+        "expanded": "false",
+        "hash": "#about"
+      }
+    },
+    {
+      "id": "F03",
+      "name": "360px Kazakh layout and metadata",
+      "status": "PASS",
+      "observed": {
+        "identity": "Ежехан Марғұлан",
+        "lang": "kk",
+        "scrollWidth": 345,
+        "title": "Ежехан Марғұлан | Ақпараттық жүйелер",
+        "width": 345
+      }
+    },
+    {
+      "id": "F04",
+      "name": "360px English layout and metadata",
+      "status": "PASS",
+      "observed": {
+        "identity": "Yezhekhan Margulan",
+        "lang": "en",
+        "scrollWidth": 345,
+        "title": "Yezhekhan Margulan | Information Systems",
+        "width": 345
+      }
+    },
+    {
+      "id": "F05",
+      "name": "768px responsive layout",
+      "status": "PASS",
+      "observed": {
+        "heading": "Учёба. Практика.\nРезультат.",
+        "lang": "ru",
+        "navVisible": "none",
+        "scrollWidth": 753,
+        "width": 753
+      }
+    },
+    {
+      "id": "F06",
+      "name": "1440px responsive layout",
+      "status": "PASS",
+      "observed": {
+        "heading": "Learning. Practice.\nProgress.",
+        "lang": "en",
+        "navVisible": "flex",
+        "scrollWidth": 1425,
+        "width": 1425
+      }
+    },
+    {
+      "id": "F07",
+      "name": "No-JavaScript fallback corrected",
+      "status": "PASS",
+      "observed": {
+        "disabled": true,
+        "js": false,
+        "name": "Ежехан Маргулан",
+        "notice": "\n      \n        JavaScript отключён · өшірулі · disabled\n        Я Ежехан Маргулан, студент 3 курса КБТУ по специальности «Информационные системы». Здесь — мой учебный проект и планы на следующий этап. Основные разделы и публичный email доступны ниже на русском языке. Переключение языка, фильтры, выбор темы и помощник для письма требуют JavaScript. Сайт не отправляет сообщения; письмо можно составить самостоятельно по указанному email. Хостинг может вести технические журналы доступа.\n        Мен Ежехан Марғұланмын. ҚБТУ-да «Ақпараттық жүйелер» мамандығы бойынша 3-курста оқимын. Бұл жерде оқу жобам мен алдағы жоспарларым жинақталған. Төмендегі негізгі бөлімдер мен ашық email орыс тілінде қолжетімді. Тілді ауыстыру, сүзгілер, көрініс тақырыбы және хат көмекшісі үшін JavaScript қажет. Сайт хабарлама жібермейді; көрсетілген email арқылы хатты өзіңіз жаза аласыз. Хостинг техникалық кіру журналдарын жүргізуі мүмкін.\n        I'm Yezhekhan Margulan, a third-year Information Systems student at KBTU. This portfolio brings together my current learning project and the next steps in my education. The main sections and public email remain available below in Russian. Language switching, filters, theme selection and the draft helper require JavaScript. The website does not send messages; you can compose an email yourself using the published address. The host may keep technical access logs.\n      \n    ",
+        "publicContact": "ezhekhanmargulan@gmail.com",
+        "school": "Лицей №178, Алматы",
+        "stale": false
+      }
+    },
+    {
+      "id": "F08",
+      "name": "Missing content script leaves truthful readable fallback",
+      "status": "PASS",
+      "observed": {
+        "disabled": true,
+        "js": false,
+        "name": "Ежехан Маргулан",
+        "publicContact": "ezhekhanmargulan@gmail.com"
+      }
+    },
+    {
+      "id": "F09",
+      "name": "Unavailable localStorage: render, language and theme remain usable",
+      "status": "PASS",
+      "observed": {
+        "initial": {
+          "lang": "en",
+          "name": "Yezhekhan Margulan",
+          "rendered": true
+        },
+        "after": {
+          "lang": "kk",
+          "rendered": true,
+          "theme": "dark"
+        }
+      },
+      "method": "Local same-origin QA fixture defines localStorage getter to throw SecurityError before app initialization; fixture excluded from deployment."
+    },
+    {
+      "id": "F10",
+      "name": "All declared project categories include the real project",
+      "status": "PASS",
+      "observed": [
+        {
+          "count": 1,
+          "emptyHidden": true,
+          "selected": "all"
+        },
+        {
+          "count": 1,
+          "emptyHidden": true,
+          "selected": "web"
+        },
+        {
+          "count": 1,
+          "emptyHidden": true,
+          "selected": "design"
+        },
+        {
+          "count": 1,
+          "emptyHidden": true,
+          "selected": "engineering"
+        }
+      ],
+      "initial_defect": "B03 / R03"
+    },
+    {
+      "id": "F11",
+      "name": "Single translated metadata title source",
+      "status": "PASS",
+      "observed": {
+        "description": "Yezhekhan Margulan's portfolio: a third-year Information Systems student at KBTU, with a learning project and plans for master's study.",
+        "lang": "en",
+        "title": "Yezhekhan Margulan | Information Systems"
+      }
+    },
+    {
+      "id": "F12",
+      "name": "Every main navigation link reaches the intended section",
+      "status": "PASS",
+      "observed": [
+        {
+          "active": "",
+          "hash": "#about",
+          "visibleTarget": -772.953125
+        },
+        {
+          "active": "",
+          "hash": "#learning",
+          "visibleTarget": 458.65625
+        },
+        {
+          "active": "",
+          "hash": "#projects",
+          "visibleTarget": 1382.921875
+        },
+        {
+          "active": "",
+          "hash": "#life",
+          "visibleTarget": 2532.296875
+        },
+        {
+          "active": "",
+          "hash": "#future",
+          "visibleTarget": 3464.1875
+        },
+        {
+          "active": "",
+          "hash": "#contact",
+          "visibleTarget": 4095.421875
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "Nested missing URL renders translated 404 with root assets",
+      "status": "PASS",
+      "observed": {
+        "links": [
+          "/index.html?lang=ru",
+          "/index.html?lang=kk",
+          "/index.html?lang=en"
+        ],
+        "styleLoaded": false,
+        "stylesheet": "/assets/styles.css",
+        "text": "404\n\nСтраница не найдена\n\nВозможно, адрес изменился. Перейдите на главную страницу.\n\nНа главную\nБет табылмады\n\nМекенжай өзгерген болуы мүмкін. Басты бетке өтіңіз.\n\nБасты бетке\nPage not found\n\nThe address may have changed. Return to the home page.\n\nReturn home",
+        "styleAssessment": "Screenshot and computed body styles verified after page settled; sheet property itself not used as test oracle."
+      }
+    },
+    {
+      "id": "F14",
+      "name": "404 home link returns to the requested language",
+      "status": "PASS",
+      "observed": {
+        "identity": "Yezhekhan Margulan",
+        "lang": "en",
+        "pathname": "/index.html"
+      }
+    },
+    {
+      "id": "F15",
+      "name": "Sampled rendered text contrast in both themes",
+      "status": "PASS",
+      "observed": [
+        {
+          "theme": "light",
+          "pairs": [
+            {
+              "background": "rgb(244, 241, 233)",
+              "fontSize": "16px",
+              "foreground": "rgb(28, 34, 40)",
+              "selector": "body",
+              "ratio": 14.22
+            },
+            {
+              "background": "rgb(244, 241, 233)",
+              "fontSize": "16px",
+              "foreground": "rgb(98, 100, 95)",
+              "selector": ".hero-description",
+              "ratio": 5.3
+            },
+            {
+              "background": "rgb(244, 241, 233)",
+              "fontSize": "14px",
+              "foreground": "rgb(28, 34, 40)",
+              "selector": "nav a",
+              "ratio": 14.22
+            },
+            {
+              "background": "rgb(28, 34, 40)",
+              "fontSize": "14px",
+              "foreground": "rgb(244, 241, 233)",
+              "selector": "[data-lang][aria-pressed=\"true\"]",
+              "ratio": 14.22
+            },
+            {
+              "background": "rgb(36, 68, 216)",
+              "fontSize": "14px",
+              "foreground": "rgb(255, 255, 255)",
+              "selector": ".button-primary",
+              "ratio": 7.26
+            },
+            {
+              "background": "rgb(255, 253, 247)",
+              "fontSize": "14px",
+              "foreground": "rgb(98, 100, 95)",
+              "selector": ".field-hint",
+              "ratio": 5.89
+            }
+          ]
+        },
+        {
+          "theme": "dark",
+          "pairs": [
+            {
+              "background": "rgb(23, 28, 36)",
+              "fontSize": "16px",
+              "foreground": "rgb(243, 240, 232)",
+              "selector": "body",
+              "ratio": 15.02
+            },
+            {
+              "background": "rgb(23, 28, 36)",
+              "fontSize": "16px",
+              "foreground": "rgb(181, 186, 194)",
+              "selector": ".hero-description",
+              "ratio": 8.77
+            },
+            {
+              "background": "rgb(23, 28, 36)",
+              "fontSize": "14px",
+              "foreground": "rgb(243, 240, 232)",
+              "selector": "nav a",
+              "ratio": 15.02
+            },
+            {
+              "background": "rgb(243, 240, 232)",
+              "fontSize": "14px",
+              "foreground": "rgb(23, 28, 36)",
+              "selector": "[data-lang][aria-pressed=\"true\"]",
+              "ratio": 15.02
+            },
+            {
+              "background": "rgb(169, 186, 255)",
+              "fontSize": "14px",
+              "foreground": "rgb(23, 33, 91)",
+              "selector": ".button-primary",
+              "ratio": 7.94
+            },
+            {
+              "background": "rgb(32, 39, 51)",
+              "fontSize": "14px",
+              "foreground": "rgb(181, 186, 194)",
+              "selector": ".field-hint",
+              "ratio": 7.69
+            }
+          ]
+        }
+      ],
+      "scope": "Sampled named text styles only; not a full WCAG conformance audit."
+    },
+    {
+      "id": "F16",
+      "name": "Final theme persists after reload",
+      "status": "PASS",
+      "observed": {
+        "lang": "en",
+        "theme": "dark"
+      }
+    },
+    {
+      "id": "F17",
+      "name": "Required-field errors localized in RU KK EN",
+      "status": "PASS",
+      "observed": [
+        {
+          "emailError": "Укажите email для ответа.",
+          "focus": "name",
+          "lang": "ru",
+          "messageError": "Напишите сообщение.",
+          "nameError": "Укажите имя."
+        },
+        {
+          "emailError": "Жауап беруге арналған email көрсетіңіз.",
+          "focus": "name",
+          "lang": "kk",
+          "messageError": "Хабарлама жазыңыз.",
+          "nameError": "Атыңызды көрсетіңіз."
+        },
+        {
+          "emailError": "Enter a reply email.",
+          "focus": "name",
+          "lang": "en",
+          "messageError": "Enter a message.",
+          "nameError": "Enter your name."
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "name": "Final valid draft uses literal text, encoded fixed recipient and verified copy",
+      "status": "PASS",
+      "observed": {
+        "children": 0,
+        "hidden": false,
+        "href": "mailto:ezhekhanmargulan%40gmail.com?subject=Message%20from%20the%20portfolio%20website&body=Name%3A%20Test%20Visitor%0AReply%20email%3A%20test.visitor%40example.org%0A%0AMessage%3A%0ARegression%3A%20%3Cimg%20src%3Dx%3E%20stays%20literal%2C%20and%20%26%20symbols%20are%20encoded.",
+        "preview": "Message from the portfolio website\n\nName: Test Visitor\nReply email: test.visitor@example.org\n\nMessage:\nRegression: <img src=x> stays literal, and & symbols are encoded.",
+        "clipboardMatches": true
+      }
+    },
+    {
+      "id": "F19",
+      "name": "Final form and preference cleanup",
+      "status": "PASS",
+      "observed": {
+        "draftHidden": true,
+        "inputs": [
+          "",
+          "",
+          ""
+        ],
+        "lang": "ru",
+        "theme": "light"
+      }
+    },
+    {
+      "id": "F20",
+      "name": "Escape closes mobile menu and restores menu focus",
+      "status": "PASS",
+      "observed": {
+        "expanded": "false",
+        "focus": "menu-toggle",
+        "navDisplay": "none"
+      }
+    }
+  ],
+  "limitations": [
+    "No InfinityFree URL existed during these tests",
+    "Second browser engine and physical-device test not executed",
+    "Independent human usability test not executed",
+    "Reduced-motion declaration inspected statically; operating-system media emulation not performed"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "observed_utc_timestamp": "2026-12-06T13:57:09.079213+00:00",
+  "scope": "Static inspection of local source only; not dynamic, deployed, semantic-language, human-usability or complete security certification.",
+  "command": "python3 tools/check_static.py",
+  "source_root": "/workspace/scratch/23bc8523a015/tsis-project",
+  "git_head_at_execution": "334fc3ff220f13e361de2fe71045da47079ddf9d",
+  "python_version": "3.12.16",
+  "node": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "public_payload_bytes": 105731,
+  "source_sha256": {
+    "site/.htaccess": "3b0b592637111ca500473ea520fea5a0f7ee0efb74c62c26632b98a0289feae8",
+    "site/404.html": "9006fdd37dd9cb578561987ea1d95837021ac6b587014a5e3941d4108563b502",
+    "site/assets/app.js": "73f0d84b23cc1e6b6d987274adfaeefcdcfc076757f4398ca5705b3c128b5c52",
+    "site/assets/content.js": "7066f4169ef6f6bc7d41d5ec794e489a0ff3ee31aeaca4b80204a88121482061",
+    "site/assets/favicon.svg": "da500ef9b86b2c8b26e8672a4eda78cee41b426a7873d7ae894165b9de52431e",
+    "site/assets/styles.css": "0f6ab3c3ac7058b8cc4d386dad853da8cee8f7126013d33424802a839e8ec62b",
+    "site/index.html": "8a3f6c9ed408625d6cf75bf88591b825d3b35e3c9c59beff53995e3c10509f14",
+    "site/responsive-preview.html": "7ca96e0dd9e645f7d537eef666d18f1546f950dfdbabb781a05d1fecf5ef0b5b",
+    "site/robots.txt": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+  },
+  "results": [
+    {
+      "id": "S01",
+      "name": "Required static release files",
+      "status": "PASS",
+      "evidence": "All four required HTML/CSS/JS files exist.",
+      "maps_to": [
+        "T12",
+        "AC-15"
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "UTF-8 decoding and replacement-character scan",
+      "status": "PASS",
+      "evidence": "Decoded 9 source files as UTF-8; no replacement characters.",
+      "maps_to": [
+        "T03",
+        "AC-06"
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "JavaScript syntax",
+      "status": "PASS",
+      "evidence": "node --check passed for 2 JavaScript files.",
+      "maps_to": [
+        "T11"
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Own content dictionary evaluation",
+      "status": "PASS",
+      "evidence": "Loaded own dictionary in a timeout-limited Node VM with no browser/network objects.",
+      "maps_to": [
+        "T03"
+      ]
+    },
+    {
+      "id": "S05",
+      "name": "Translation key and artifact parity",
+      "status": "PASS",
+      "evidence": "126 nonempty matching UI keys per language; translated project/learning fields present. Meaning not certified.",
+      "maps_to": [
+        "T03",
+        "AC-06"
+      ]
+    },
+    {
+      "id": "S06",
+      "name": "Declared translation key references",
+      "status": "PASS",
+      "evidence": "99 literal data-i18n/t() references resolve. Dynamic lookup coverage requires browser tests.",
+      "maps_to": [
+        "T02",
+        "AC-06"
+      ]
+    },
+    {
+      "id": "S07",
+      "name": "Declared local runtime asset references",
+      "status": "PASS",
+      "evidence": "7 local asset references resolve within site/.",
+      "maps_to": [
+        "T12",
+        "AC-15"
+      ]
+    },
+    {
+      "id": "S08",
+      "name": "Same-document anchors and ID uniqueness",
+      "status": "PASS",
+      "evidence": "12 declared fragment links resolve; no duplicate IDs.",
+      "maps_to": [
+        "T01",
+        "AC-02"
+      ]
+    },
+    {
+      "id": "S09",
+      "name": "Initial semantics and metadata",
+      "status": "PASS",
+      "evidence": "HTML5, supported lang, charset, title/description/viewport, landmarks, h1 and main-targeted skip link declared.",
+      "maps_to": [
+        "T01",
+        "T06",
+        "AC-01",
+        "AC-10"
+      ]
+    },
+    {
+      "id": "S10",
+      "name": "Declared control names and image alternatives",
+      "status": "PASS",
+      "evidence": "16 static controls have text/label/ARIA names; declared images have alt. Rendered accessibility still needs browser inspection.",
+      "maps_to": [
+        "T06",
+        "AC-10"
+      ]
+    },
+    {
+      "id": "S11",
+      "name": "No declared remote runtime dependencies or transport",
+      "status": "PASS",
+      "evidence": "No remote scripts/styles/fonts/media, CSS imports or fetch/XHR/WebSocket/beacon calls declared. Runtime requests are a browser-test concern.",
+      "maps_to": [
+        "T11",
+        "T12",
+        "AC-12",
+        "AC-15"
+      ]
+    },
+    {
+      "id": "S12",
+      "name": "Deployment artifacts and obvious-secret signatures",
+      "status": "PASS",
+      "evidence": "Scanned 9 public files; no forbidden artifacts or selected secret signatures. Not an exhaustive secret audit.",
+      "maps_to": [
+        "T11"
+      ]
+    },
+    {
+      "id": "S13",
+      "name": "Uncompressed public payload below 250 KB",
+      "status": "PASS",
+      "evidence": "105731 bytes across 9 files (limit 250000 bytes).",
+      "maps_to": [
+        "T12",
+        "AC-15"
+      ]
+    },
+    {
+      "id": "S14",
+      "name": "Configured public URL schemes",
+      "status": "PASS",
+      "evidence": "0 configured URLs use HTTPS; absent URLs are explicit. Email syntax checked when supplied; ownership is not verified.",
+      "maps_to": [
+        "T09",
+        "AC-05",
+        "AC-11"
+      ]
+    },
+    {
+      "id": "S15",
+      "name": "Owner content and contact readiness",
+      "status": "PASS",
+      "evidence": "Required structural fields and ownerConfirmed flag present; human evidence must be reviewed separately.",
+      "maps_to": [
+        "T08",
+        "T18",
+        "AC-04",
+        "AC-11"
+      ]
+    },
+    {
+      "id": "S16",
+      "name": "No declared HTML/code-evaluation sinks",
+      "status": "PASS",
+      "evidence": "No selected HTML/eval sinks, inline event attributes or script URL schemes. Manual data-flow review remains required.",
+      "maps_to": [
+        "T11",
+        "AC-18"
+      ]
+    },
+    {
+      "id": "S17",
+      "name": "Focus and reduced-motion declarations",
+      "status": "PASS",
+      "evidence": "Focus styling and a prefers-reduced-motion rule are present. Contrast, visibility and actual animation behavior require browser checks.",
+      "maps_to": [
+        "T07",
+        "AC-10",
+        "AC-13"
+      ]
+    },
+    {
+      "id": "S18",
+      "name": "Dictionary and application script order",
+      "status": "PASS",
+      "evidence": "content.js precedes app.js without async attributes.",
+      "maps_to": [
+        "T13",
+        "AC-15"
+      ]
+    }
+  ],
+  "totals": {
+    "PASS": 18
+  },
+  "static_failures": false,
+  "release_complete": false,
+  "release_note": "Static checks cannot establish public HTTPS launch, truthful owner approval, translated meaning or another person's test. See full release gates."
+}
