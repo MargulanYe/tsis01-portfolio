@@ -1,0 +1,8 @@
+{
+  "captured_at": "2026-12-06T03:42:10.721499+00:00",
+  "commit": "0a94832b5cd1de6dc466f24b5375a3392d9e7242",
+  "tag": "prototype-v0.1",
+  "archive": "docs/evidence/first-usable-site.zip",
+  "sha256": "2b73d66453d9d3598b57304e54e06fe48fdf6f9643c5309f9616172c20cbf9ad",
+  "description": "First complete implementation captured before browser review and later corrections; contains owner-supplied facts. Not a verified public deployment."
+}

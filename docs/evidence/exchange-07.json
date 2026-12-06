@@ -1,0 +1,97 @@
+{
+  "exchange_id": "07",
+  "stage": "debugging/refactoring",
+  "tool": "ChatGPT agent collaboration",
+  "model": "GPT-6 Astra Pro (inherited parent; UI label)",
+  "provenance": "current session, assistant-orchestrated, not student-authored",
+  "recorded_at_utc": "2026-12-06 03:46:15 UTC",
+  "clock_source": "clock.curr_time observed after the implementation changes and checks",
+  "prompt": "Actual AI exchange 7 (debugging/refactoring). First version archived/tagged 0a94832 / prototype-v0.1. Read docs/testing/initial-review.md and current code. Root browser QA confirmed language/metadata/hash, dark persistence, form required/invalid/safe preview/copy/reset, preference reset and skip link pass. Root confirmed Design filter yields 0 though project.categories has design; screenshot CTA arrow glyphs render as boxes; language buttons measured ~10.24px font / 30px height desktop, too small. Fix concrete issues in ONLY site/index.html, site/assets/styles.css, site/assets/app.js, site/404.html and NEW site/.htaccess; content.js belongs translation agent but request needed copy changes from root. (1) Synchronize default HTML and noscript with confirmed owner facts and public email, truthful three-language noscript explanation, meaningful no-JS content; don't show stale 'not supplied'. Prefer build-time snapshot helper? Keep no-JS default readable. (2) 404 root-absolute styles/favicon/home link to work at nested unknown URL, add minimal InfinityFree Apache config DirectoryIndex index.html and ErrorDocument 404 /404.html (avoid speculative HTTPS redirect until host known). (3) Honor project.categories array with fallback to primary category, maintain honest empty state. (4) Use one localized title source (dictionary metaTitle) and remove unintended override from renderProfile. (5) Enlarge labels to >=14px where practical, body copy >=16px, language/menu/theme touch targets >=44px on mobile; keep responsive header at360px. Remove decorative arrows on all buttons/links and any missing-glyph icons; retain meaningful plain labels. (6) On mobile link selection close menu and move focus to the linked section heading/section with tabindex=-1 as appropriate; Escape returns to menu. (7) Review form copy status semantics: never claim actual email app opened merely on click; existing string may be cautious fine. Keep supplied data and safe local-only form behavior. Record each actual fix and checks; do not claim browser verification (root does). Save exact prompt+all relevant followups+complete final response docs/evidence/exchange-07.json. Final 400–700 words. No git or server/browser changes. Root will fix local preview 404 handler and create responsive QA harness separately.",
+  "additional_instructions": [
+    "Root browser confirmed R01: sandbox scripts-disabled fallback still says biography/email not supplied, public-contact missing, default generic text. This is genuine reproduced defect before your fixes. I also verified mobile original labels9.12px and targets26x30; your announced fix will address. Sandbox allow-scripts/no-same-origin did not initialize app (CSP/opaque origin interplay); will replace storage test fixture with explicit same-origin localStorage getter throwing SecurityError, not attribute site fault."
+  ],
+  "full_response": "Implemented the debugging and refactoring changes in **/workspace/scratch/23bc8523a015/tsis-project/site/**, limited to `index.html`, `assets/styles.css`, `assets/app.js`, `404.html` and the new `.htaccess`. The exact exchange is saved in **docs/evidence/exchange-07.json**. This is a current-session assistant-orchestrated development exchange; no historical student work, teacher approval or independent human test is implied.\n\n### Content and error recovery\n\nThe initial Russian HTML now contains the confirmed name, KBTU programme and year, Lyceum No. 178, billiards, school-completion milestone, volunteering, future education plans and the approved public email. Its title and description match the current Russian dictionary. Static contact is a real email link, so visitors can find the address without running JavaScript.\n\nThe three no-script paragraphs now include the supplied introduction in Russian, Kazakh and English. They explain that the main content below remains in Russian and identify the interactions that need JavaScript. They no longer claim that biography or contact information is missing. They describe the lack of website message sending and acknowledge possible hosting logs. The existing dictionary was read but not modified.\n\nThe 404 document now uses root-relative stylesheet, favicon and home URLs, addressing nested missing-path resolution. The new Apache configuration contains only `DirectoryIndex index.html` and `ErrorDocument 404 /404.html`. No speculative HTTPS redirect or unverified host-specific setting was added. The coordinating assistant remains responsible for the local preview server's 404 response and eventual hosted verification.\n\n### Filtering, metadata and keyboard behavior\n\nProject filtering now checks the declared `categories` array, falling back to the primary `category` when that array is absent or empty. The existing selected-state, count and honest empty-state behavior remains. No projects were invented to fill categories.\n\nThe translated `metaTitle` is now the sole runtime page-title source. I removed the subsequent name-plus-subtitle override from profile rendering.\n\nWhen a mobile navigation link is activated, the menu closes and focus moves deliberately to the destination heading, with `tabindex=\"-1\"`. The fragment is updated and the section is scrolled into view. Escape retains its separate behavior of closing the menu and returning focus to its control.\n\n### Readability and decorative marks\n\nStyles now specify at least 14px for the previous small literal font sizes, 16px for ordinary prose and field input, and 44px minimum mobile language, theme and menu controls. The mobile header uses two rows so these targets and the confirmed name can fit without compressing the labels. This increases header height intentionally; section scroll offsets were adjusted.\n\nDecorative arrow glyphs were removed from links and buttons. The education and personal-section marks now use CSS geometry rather than font symbols. The large original SVG composition remains. This addresses the reported missing-glyph boxes without introducing external assets.\n\nThe email-app status was reviewed and retained: its translated wording says the application may open and expressly avoids confirming delivery. The local validation, literal preview, guarded preferences and clipboard result handling were preserved.\n\n### Checks and limits\n\n`node --check site/assets/app.js` passed. Sixteen bounded source assertions also passed, covering IDs/fragments, confirmed fallback facts/contact, three no-script languages, removed glyphs, 404 paths/configuration, title authority, category membership, explicit heading focus, declared font/target sizes and absence of unsafe HTML sinks.\n\nThese are source and syntax checks, not rendered browser verification. I notified the coordinating assistant that the changes are ready for regression testing. I did not operate a browser, alter Git, change the server or publish the site.",
+  "modified_files": [
+    "site/index.html",
+    "site/assets/styles.css",
+    "site/assets/app.js",
+    "site/404.html"
+  ],
+  "created_files": [
+    "site/.htaccess",
+    "docs/evidence/exchange-07.json"
+  ],
+  "review_input": "docs/testing/initial-review.md",
+  "initial_output_preservation": "Parent confirmed prototype-v0.1 / 0a94832 before this exchange; this agent did not modify Git.",
+  "observed_checks": [
+    {
+      "command": "node --check site/assets/app.js",
+      "exit_code": 0
+    },
+    {
+      "source_assertion": "unique_ids",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "fragment_targets",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "confirmed_name_in_initial_html",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "public_email_in_static_link",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "confirmed_education_in_static_html",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "no_stale_static_not_provided",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "three_noscript_languages",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "no_decorative_arrow_or_missing_symbol_glyphs",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "root_absolute_404_assets_and_home",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "apache_minimal_error_configuration",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "one_dynamic_title_authority",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "multiple_category_membership",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "mobile_explicit_heading_focus",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "all_literal_font_sizes_at_least_14px",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "touch_size_rules_present",
+      "status": "PASS"
+    },
+    {
+      "source_assertion": "no_unsafe_html_sinks",
+      "status": "PASS"
+    }
+  ],
+  "evidence_limits": "Source and syntax checks only. Browser regression is performed separately by the coordinating assistant. No teacher approval, owner translation approval, independent-person usability test, host behavior or public deployment claimed."
+}
