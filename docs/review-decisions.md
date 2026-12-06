@@ -1,0 +1,13 @@
+# AI suggestions and coordinating-agent decisions
+
+These decisions describe the current assistant-orchestrated workflow. They are not claimed to be the student's independent evaluation; the owner must review them before submission. Each entry identifies a real suggestion and the evidence used to assess it. Later execution evidence and fixes are added below.
+
+| ID | Disposition | Actual suggestion and source | Decision and reasoning | Verification / scope |
+| --- | --- | --- | --- | --- |
+| DEC-01 | ACCEPTED | Planning/design agents proposed static HTML/CSS/JS and one page with stable anchors (exchanges 01–02). | Adopt a buildless deployable directory for the required free host and direct section navigation. | Repository source structure and asset checks; public-host compatibility still requires actual deployment. |
+| DEC-02 | ACCEPTED | Design/content agents proposed separate local RU/KK/EN dictionaries, `kk` language metadata and guarded preference storage (exchanges 02–03). | Adopt the data separation and standard language codes; keep every visible/accessible state translated. | Translation-key and browser language/metadata checks must support implementation, not only the proposal. |
+| DEC-03 | ACCEPTED | Design agent proposed system fonts, original geometric visuals, no remote font service, no authentication or private photos (exchange 02). | Adopt these choices because a public portfolio does not need an account backend or remote asset dependencies. | Public asset/source inventory and network/dependency review. System fonts are not redistributed. |
+| DEC-04 | CORRECTED | Planning baseline described “collect no visitor personal data,” while the design/content agents proposed a local draft form (exchanges 01–03). | Clarify that draft fields are handled transiently in browser memory but never remotely submitted or persisted by the app. Hosting logs/security mechanisms are separately controlled by the provider. | Requirements addendum and privacy text distinguish application behavior from host behavior; form/storage checks verify the implementation. |
+| DEC-05 | REJECTED | Planning agent proposed excluding every form and recording all form tests as NOT APPLICABLE (exchange 01). | Add a useful local email-draft helper with genuine validation and no-send disclosure. Reject the blanket N/A test claim; only backend message sending and authentication remain out of scope. | FR-13, US-11 and AC-17–19 were added before implementation; execute T21–T23. |
+
+No intentionally faulty suggestion was manufactured for this table. The corrected and rejected entries resolve real differences between the independent planning and design proposals. Acceptance of a design decision is not by itself a passed test.

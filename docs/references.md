@@ -1,0 +1,12 @@
+# Sources and attribution
+
+1. **Course assignment supplied by the user.** *Lesson #14 - Software Engineering - TSIS #01*, 55 pages. Project and host: pp. 6–13; planning: pp. 18–19; ethics: pp. 20–21; design: pp. 22–23; implementation: pp. 24–25; translations: pp. 26–27; tests: pp. 28–29; AI evidence: pp. 30–31; deployment/reflection: pp. 32–33; content: pp. 34–35; four deliverables: pp. 43–44; teacher checkpoints: p. 48; submission recipient and subject: p. 51; deadline: p. 52. The assignment itself does not specify a deadline timezone.
+2. **InfinityFree documentation.** Document root and index filenames: https://forum.infinityfree.com/t/why-do-i-see-the-default-welcome-page/49317/1 . Accessed 2026-12-06.
+3. **InfinityFree documentation.** Free-subdomain HTTPS certificate note: https://forum.infinityfree.com/t/how-to-get-free-ssl-https-on-infinityfree/49323/ . Accessed 2026-12-06.
+4. **InfinityFree documentation.** Allowed upload location and file-size limits: https://forum.infinityfree.com/t/why-are-my-files-deleted-after-uploading-them/49310 . Accessed 2026-12-06.
+5. **MDN Web Docs.** The HTML `lang` attribute and accessibility: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/lang . Accessed 2026-12-06.
+6. **MDN Web Docs.** Browser localStorage and possible SecurityError conditions: https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage . Accessed 2026-12-06.
+7. **MDN Web Docs.** Client-side constraint validation: https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation . Accessed 2026-12-06. This project's form prepares a local draft and has no server receiver; the reference's warning that client-side validation does not replace server validation remains relevant if a backend is added later.
+8. **MDN Web Docs.** CSP delivery and supported meta behavior: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Headers/Content-Security-Policy and https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/http-equiv . Accessed 2026-12-06. A meta policy is not claimed to implement arbitrary HTTP response headers.
+
+The submitted design, code, diagrams and geometric assets are original AI-assisted work created in this session. No example personal website was copied. Personal facts must originate with the owner. Technical documentation informs behavior; no lengthy copyrighted passages are reproduced.

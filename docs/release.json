@@ -1,0 +1,60 @@
+{
+  "author_name": "Yezhekhan Margulan",
+  "names": {
+    "ru": "Ежехан Маргулан",
+    "kk": "Ежехан Марғұлан",
+    "en": "Yezhekhan Margulan"
+  },
+  "status": "Published on InfinityFree; 10 hosted checks passed; remaining external assignment reviews are listed",
+  "public_url": "https://yezhekhan-margulan.infinityfree.me/",
+  "source_repository_url": "https://github.com/MargulanYe/tsis01-portfolio",
+  "history_bundle": "history.bundle (original development history; GitHub upload commits are separate)",
+  "repository_source_tag": "repository-source-v1",
+  "delivery_method": "Three individual attachments plus the public source-repository link; no ZIP attachment",
+  "final_commit": "54b494927a3105a33bf32143d8efb2ed92876935",
+  "baseline_commit": "8a628ceb03dd029c4cad89a0efba5b8c78880ef9",
+  "initial_commit": "0a94832b5cd1de6dc466f24b5375a3392d9e7242",
+  "initial_output_archive": "docs/evidence/first-usable-site.zip",
+  "release_tag": "hosted-release-v1.0",
+  "launch_date": "2026-12-06",
+  "generated_at": "2026-12-06T13:58:09.838666+00:00",
+  "owner_confirmed": true,
+  "owner_translation_review": "PENDING: owner supplied facts but has not yet reviewed generated translations",
+  "human_test": "NOT RUN: no independent person test recorded",
+  "hosting": "Free InfinityFree account and subdomain created by the owner; public files uploaded and extracted into htdocs through the authenticated file manager. Public HTTPS origin verified in Chromium.",
+  "contact_email": "ezhekhanmargulan@gmail.com",
+  "content_resolution": "KBTU Information Systems year 3, Lyceum 178 in Almaty, billiards, volunteering and bachelor-to-master plans supplied by owner. Current site is the learning/project evidence. No invented awards, course completions, dates or organizations.",
+  "ai_provenance": "Current-session assistant-orchestrated development exchanges; not historical student-authored chat or proof of student/teacher review",
+  "teacher_checkpoints": {
+    "CP-01": "PENDING",
+    "CP-02": "PENDING",
+    "CP-03": "PENDING",
+    "CP-04": "PENDING",
+    "CP-05": "PENDING"
+  },
+  "blockers": [
+    "Owner review of final translations, claims and reflection",
+    "Independent person usability test with actual feedback",
+    "Second browser engine verification",
+    "Teacher checkpoints have no recorded approvals"
+  ],
+  "local_validation": {
+    "static_checks_passed": 18,
+    "browser_regression_passed": 20,
+    "public_payload_bytes": 105731,
+    "browser": "Cloud Chrome / Chromium",
+    "responsive_css_widths": [
+      360,
+      768,
+      1440
+    ]
+  },
+  "launch_timezone": "Asia/Qyzylorda",
+  "hosted_checks": {
+    "status": "PASS",
+    "passed": 10,
+    "checked_at": "2026-12-06T13:54:26.057Z",
+    "source": "docs/testing/hosted-results.json",
+    "mobile_method": "Same-origin 360×900 CSS-pixel iframe; not a physical phone"
+  }
+}
