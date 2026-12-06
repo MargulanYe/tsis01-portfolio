@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Local responsive and failure-mode test harness</title>
+<style>body{margin:0;background:#d9dfe8;color:#172031;font:15px system-ui,sans-serif}header{padding:14px 22px;background:#fff;display:flex;align-items:center;gap:18px;flex-wrap:wrap}h1{font-size:17px;margin:0}nav{display:flex;gap:10px;flex-wrap:wrap}a{color:#173cb5}#summary{padding:8px 22px;margin:0}#stage{padding:12px 22px 30px;overflow:auto}iframe{display:block;background:#f4f1e9;border:1px solid #b5bfd0;height:920px;box-shadow:0 10px 35px #17203122}.note{max-width:900px;font-size:13px}button{font:inherit;padding:7px 12px}</style></head>
+<body><header><h1>Local responsive test</h1><nav aria-label="Viewport and failure modes">
+<a href="?width=360&lang=ru">360px RU</a><a href="?width=360&lang=kk">360px KZ</a><a href="?width=360&lang=en">360px EN</a><a href="?width=768&lang=ru">768px</a><a href="?width=1440&lang=en">1440px</a><a href="?width=360&lang=ru&mode=noscript">Scripts disabled</a><a href="?width=360&lang=en&mode=nostorage">Storage denied</a><a href="?width=360&lang=ru&mode=blockedcontent">Content script blocked</a>
+</nav></header><p id="summary" role="status"></p><div id="stage"></div>
+<script>
+const params=new URLSearchParams(location.search);
+const width=[320,360,768,1440].includes(Number(params.get('width')))?Number(params.get('width')):360;
+const lang=['ru','kk','en'].includes(params.get('lang'))?params.get('lang'):'ru';
+const mode=['normal','noscript','nostorage','blockedcontent'].includes(params.get('mode'))?params.get('mode'):'normal';
+const frame=document.createElement('iframe');frame.id='site-frame';frame.title='Portfolio test viewport';frame.style.width=width+'px';
+if(mode==='noscript')frame.setAttribute('sandbox','');
+frame.src=(mode==='blockedcontent'?'/__qa__/blocked-content':mode==='nostorage'?'/__qa__/denied-storage':'/')+'?lang='+lang;
+document.querySelector('#stage').append(frame);
+document.querySelector('#summary').textContent='CSS viewport: '+width+'px; language: '+lang+'; mode: '+mode+'. This is a local test fixture, not an actual phone or a public launch.';
+</script></body></html>
