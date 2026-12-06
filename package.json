@@ -1,0 +1,8 @@
+{
+  "name": "tsis-personal-portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Buildless trilingual portfolio; package metadata is for local preview only.",
+  "scripts": { "dev": "node tools/serve.mjs" },
+  "license": "MIT"
+}
