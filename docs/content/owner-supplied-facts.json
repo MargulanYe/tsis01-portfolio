@@ -1,0 +1,19 @@
+{
+  "record_type": "owner-supplied facts; not an agent exchange",
+  "observed_utc_timestamp": "2026-12-06T03:41:37.483861+00:00",
+  "question": "Пришлите одним сообщением данные для сайта: как писать имя и фамилию на RU/KZ/EN, специальность и курс в KBTU, предыдущая школа, интересы, реальные проекты/достижения/активности, планы и публичный email или ссылки. Можно коротко; если чего-то нет, так и напишите.",
+  "exact_user_answer": "Ежехан Маргулан/Ежехан Марғұлан/Yezhekhan Margulan\nСпециалность IT(IS - Information Systems) 3 курс,окончил 178 лицей в Алмате,интересы - играть в бильярд,из активности был волонтером,планы - окончить бакалавр и поступить на магистру\nezhekhanmargulan@gmail.com",
+  "exact_infinityfree_answer": "Аккаунта пока нет",
+  "provenance": "Exact user text relayed by coordinating parent from the current conversation.",
+  "public_use_basis": "The owner answered an explicit request for content and a public email for the requested personal website. Public-site use of the supplied details is within that request.",
+  "interpretation_notes": [
+    "KBTU affiliation is taken from the question context and the owner answer giving major and year.",
+    "The school completion is an educational milestone, not an award.",
+    "Volunteering is generic because no organization, date or role was supplied.",
+    "No course history, awards, certificates, external project, work experience or social profiles are invented.",
+    "Name spellings preserve the three owner-provided forms exactly."
+  ],
+  "student_translation_review": "pending; supplying facts is not approval of AI-generated translated prose",
+  "teacher_review": "not recorded",
+  "independent_human_testing": "not recorded"
+}
